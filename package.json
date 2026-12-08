@@ -1,0 +1,5 @@
+{
+  "name": "absensi-santri",
+  "private": true,
+  "engines": { "node": ">=18" }
+}
